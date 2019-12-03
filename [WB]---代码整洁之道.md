@@ -1,1 +1,0 @@
-![代码整洁之道](https://img3.doubanio.com/lpic/s4103991.jpg)
